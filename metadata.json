@@ -1,0 +1,8 @@
+{
+  "name": "Portfólio Minimalista",
+  "description": "Um portfólio pessoal minimalista com tema roxo, estruturado como uma landing page moderna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
